@@ -2,7 +2,7 @@
 
 - Make your changes
 - Bump the version number in the plist files and the podspec in the /Palau folder there are 4 targets, iOS, watchOS, tvOS and macOS so don't forget them all
-- Update travils file if necessary
+- Update travis file if necessary
 - Lint the travis file
 
 ```
